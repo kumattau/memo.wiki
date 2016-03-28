@@ -1,3 +1,15 @@
 == Maven
 
+=== Archtype
+
+http://www.ne.jp/asahi/hishidama/home/tech/apache/maven/archetype.html
+
+プロジェクトの雛形
+
+
+
 === tycho
+
+以下の archtype で product 以外一通り作成してくれる。
+
+https://github.com/open-archetypes/tycho-eclipse-plugin-archetype
