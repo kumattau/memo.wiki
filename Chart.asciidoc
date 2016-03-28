@@ -1,5 +1,5 @@
-= Chart
+== Chart
 
-== Terminology
+=== Terminology
 
 image::http://www.kan.org/tips/images/excel_chart_overview.jpg[]

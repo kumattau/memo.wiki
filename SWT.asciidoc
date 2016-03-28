@@ -1,9 +1,9 @@
-= SWT/JFace
+== SWT/JFace
 
-== SWT Graphic and AWT Graphic2D Mappings
+=== SWT Graphic and AWT Graphic2D Mappings
 
 
-== ILazyTreeContentProvider
+=== ILazyTreeContentProvider
 
 http://func001.tumblr.com/post/19781280818/ilazytreecontentprovider%E3%83%A1%E3%83%A2
 

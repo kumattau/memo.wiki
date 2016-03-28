@@ -1,14 +1,14 @@
-= Eclipse
+== Eclipse
 
-== PropertySheet
+=== PropertySheet
 
 プロパティを表示するGUI
 
-== IPropertySource
+=== IPropertySource
 
 プロパティシートに紐付けるデータ
 
-== SWT redraw / update / layout
+=== SWT redraw / update / layout
 
 * redraw ... 次回再描画するようにマークする
 * update ... 再描画する (完了するまでブロック)
@@ -21,7 +21,7 @@ Note: Layout is different from painting.
 If a child is moved or resized such that an area in the parent is exposed, then the parent will paint. 
 If no child is affected, the parent will not paint.
 
-== ISelectionProvider
+=== ISelectionProvider
 
 選択状態を公開するインタフェース。リスナをきちんと実装しないと通知されないので注意。
 
@@ -30,7 +30,7 @@ If no child is affected, the parent will not paint.
 * addSelectionChangeListener
 * removeSelecitonChangeListener
 
-== IAdaptable
+=== IAdaptable
 
 getAdaptor で問い合わせに必要なオブジェクトを返却する。
 

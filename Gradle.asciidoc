@@ -1,6 +1,6 @@
-= Gradle
+== Gradle
 
-== compatibility
+=== compatibility
 
 旧バージョン用にコンパイルする場合、ランタイムのバージョンも合わせる。
 
@@ -16,7 +16,7 @@ compileJava {
 }
 ----
 
-== wuff
+=== wuff
 
 source/target を java-1.8 に指定した場合、作成した 3.x 系 RCP が起動できない。
 
