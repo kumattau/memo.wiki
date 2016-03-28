@@ -1,0 +1,23 @@
+= Gradle
+
+== compatibility
+
+旧バージョン用にコンパイルする場合、ランタイムのバージョンも合わせる。
+
+http://vcs.hatenablog.com/entry/java/cross-compile-bootclasspath
+
+----
+sourceCompatibility = '1.7'
+targetCompatibility = '1.7'
+
+compileJava {
+  options.fork = true
+  options.bootClasspath = "/usr/lib/jvm/jdk-7-oracle-x64/jre/lib/rt.jar"
+}
+----
+
+== wuff
+
+source/target を java-1.8 に指定した場合、作成した 3.x 系 RCP が起動できない。
+
+
